@@ -2,13 +2,14 @@
     padding: 0;
     margin:0;
     box-sizing: border-box;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 body{
     display: flex;
+    align-items: center;
     justify-content: center;
-    background-color: rgb(159, 159, 182);
+    background-color: rgb(55, 62, 76);
     height: 100vh;
 }
 
@@ -19,13 +20,14 @@ body{
     grid-template-rows: repeat(3,1fr);
     gap: 30px;
     width: 500px;
-    height: 800px;
+    height: 500px;
 
 }
 
 .item
 {
     display: flex;
+    font-size: 20px;
     justify-content: center;
     align-items: center;
     background-color: antiquewhite;
@@ -34,15 +36,58 @@ body{
 .item1{
     grid-row-start: 1;
     grid-row-end: 4;
+    background-color: aqua;
 }
 
 .item2{
-    grid-column-start: 2;
-    grid-column-end: 4;
+   
+    background-color: aqua;
 }
 
 .item6{
     grid-row: 2 / 4;
     grid-column: 4 / 5;
+    background-color: aqua;
 }
 
+.item4{
+    background-color: aqua;
+}
+
+.item8{
+    background-color: aqua;
+}
+
+.item7{
+    background-color: antiquewhite;
+}
+
+.item5{
+    background-color: azure;
+}
+
+.item3{
+    background-color: azure;
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
+
+
+@media (max-width:768px)
+{
+    .container{
+    width: 80%;
+    height: 200px;
+
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+
+    }
+  
+
+    .item{
+       min-height: 120px;
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
